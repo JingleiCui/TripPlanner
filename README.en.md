@@ -88,6 +88,8 @@ Try copying this prompt against the public sample fixtures in [`evals/fixtures/f
 
 Past photos remind you what settings looked like, while a single sentence in a review—“everyone was glad to rest back at the hotel after lunch”—often decides whether the next family trip actually works. Below is a side-by-side comparison using the exact same [licensed West Lake photos](evals/fixtures/family/photos/) (`2025-06-19`) and 4-day Hangzhou family constraints, **swapping only the review file** ([sample notes & CC BY-SA 4.0 credits](evals/fixtures/family/README.md)):
 
+> The output excerpts below are illustrative: travel times, fares, and opening hours are not verified facts and must appear in the pre-departure checklist in real use.
+
 | Dimension | Round A: With [`review-a.md`](evals/fixtures/family/review-a.md) (favors short flat lakeside walks + birdwatching + midday hotel rest) | Round B: Swapping only [`review-b.md`](evals/fixtures/family/review-b.md) (disliked lakeside wind; favors indoor museums + crafts + seating) |
 | --- | --- | --- |
 | **Top Destination** | **Huzhou · South Taihu Lakeside** (or Shaoxing flat waterfront zone) | **Suzhou · Jinji Lake Cultural & Museum District** (or Shanghai museum cluster) |

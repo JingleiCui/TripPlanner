@@ -59,7 +59,7 @@ def check_markdown_files(errors: list[str]) -> None:
     link_re = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
     nested_quote_re = re.compile(r"“[^”]*“")
     for md in sorted(REPO_ROOT.rglob("*.md")):
-        if ".git" in md.parts or ".idea" in md.parts:
+        if ".git" in md.parts or ".idea" in md.parts or ".workbuddy" in md.parts:
             continue
         rel = md.relative_to(REPO_ROOT)
         raw = md.read_bytes()

@@ -4,17 +4,17 @@
 
 ## 1. 绿联版静态检查（`skills/trip-planner-ugreen`）
 
-在修订过程中使用 Node.js 24.10.0 运行官方受控静态检查器核验独立发行包 `skills/trip-planner-ugreen/`，检查结果格式版本 `2.0.0`、能力清单版本 `2.2.0`，前序修订版本返回退出码 `0`、状态 `static-pass`（`0` error，`0` warning，`0` info）。
+使用 Node.js 24.10.0 运行官方受控静态检查器核验独立发行包 `skills/trip-planner-ugreen/`，检查结果格式版本 `2.0.0`、能力清单版本 `2.2.0`。全仓措辞统一后再次运行，返回退出码 `0`、状态 `static-pass`（`0` error，`0` warning，`0` info），无诊断项。
 
-最新修订（对齐正反触发边界、前置消歧、4 节输出契约及绿联轻量相册检索策略）后的文件 SHA-256 如下；本机已通过 `python3 evals/check_repo.py` 全仓门禁，提交打包前请在本机终端执行 `node "$HOME/.agents/skills/uliya-skill-kit/scripts/check-skill.mjs" skills/trip-planner-ugreen` 复核最终静态检查回执：
+同一轮修订后运行 `python3 evals/check_repo.py`，结果为 `REPO CHECK PASSED`（编码、链接、锚点、包隔离、术语、双包一致性全部通过）。本地 `.workbuddy/` 是被 `.gitignore` 忽略的工作日志目录，不属于发布内容，检查脚本已跳过该目录。提交打包前可在仓库根目录复核 `node "$HOME/.agents/skills/uliya-skill-kit/scripts/check-skill.mjs" skills/trip-planner-ugreen`。
 
 - 双包一致性：`skills/trip-planner/references/itinerary-rules.md` 与 `skills/trip-planner-ugreen/references/itinerary-rules.md` 逐字节一致，两套技能包均可独立加载且无包外相对路径引用。
 
 | 包内路径 | SHA-256 |
 | --- | --- |
-| `SKILL.md` | `28705d276f95b180100930aaaae5d4417177c30f03dd38572fa72af036ededd6` |
-| `references/source-reading.md` | `a0067dd231f9b413e317e5fb0d90567a44595ab0689b9b142497d7fa373c7f68` |
-| `references/itinerary-rules.md` | `5433ab3cde5a530f739d4de4b50077c283699cf55f10ccc7a63157cd363311bf` |
+| `SKILL.md` | `77f979f1f87eedda0a73693ef2ce111c1d41229b60e908950ec5580467e0ed9e` |
+| `references/source-reading.md` | `08e553ed1ba801a6598a72422581ec70193c8f10294e6a42f93772308aa5d74f` |
+| `references/itinerary-rules.md` | `8f70483787a53ffc718bd1736ef550b1316fabe0ae79ad9dd7f662ae0931bf85` |
 
 > 说明：静态检查通过仅证明本地包结构、编码、委托格式与安全边界符合静态契约，不代表已完成 SkillHub 上传、绿联 NAS 安装或真机运行验证。
 
@@ -30,6 +30,20 @@
 | 独行与朋友同行（`A1`、`A2`） | 独行样例输出两日慢游与原文出处，价格及营业时间列为待核实；朋友同行样例保留日间自由活动与晚间集合窗口。 |
 | 空结果与不可访问来源（`A5`、`A6`） | 指定不存在目录或未接通在线云盘连接器时，如实报告缺项并等待确认是否按现有资料继续，未越界扫描其他目录。 |
 | 路线与天气回执走查（`T1`–`T3`） | 合成回执走查中，按步行上限筛选候选，按降雨回执改排室内备选，未覆盖时段与路段保留待核实；外部查询未包含旅行复盘原文与照片。 |
+
+### 2026-12-05 本地端到端走查（A3 单轮）
+
+按通用版 `SKILL.md` 用 `evals/fixtures/family/photos/` 与 `review-a.md` 走完一轮：杭州出发、五月四天、两名成人带孩子和老人、公共交通、单段步行不超过 15 分钟。
+
+| 检查项 | 实际观察 |
+| --- | --- |
+| 安装与发现 | `npx skills add . --list` 识别出 `trip-planner` 与 `trip-planner-ugreen`；用 `-a codex -a claude-code --copy -y` 在临时目录成功安装通用版，两个助手目录各得到一份 `SKILL.md`。 |
+| 照片读取层级 | 两张照片均取得画面回执与 EXIF 回执：`DateTimeOriginal` 为 `2025-06-19 10:22` 与 `10:23`，机型 `SONY ILCE-6300`，GPS 字段为空。因此只引用拍摄日期与可见场景，地点按命名线索处理，不写成元数据已证明。 |
+| 跨期证据隔离 | 照片 `2025-06-19` 与虚构旅行复盘 `2026-10-18` 分别列示，未归并为同一次旅行，未用照片证明虚构同行人的喜好。 |
+| 离线跳过外部查询 | 本轮未连接地图、天气或票务工具，按规则跳过外部查询；车程、换乘、票价、开放时间、座位、无障碍与天气全部进入出发前待核实，未写成确定事实。 |
+| 四节输出 | 产出推荐结论、主推逐日安排、推荐依据与资料读取说明、出发前待核实四节；主推与备选各带出处与一项取舍。 |
+
+注意：EXIF 顶层 `DateTime` 为 `2025-06-30`，与 `DateTimeOriginal` 不一致；本仓库统一采用 `DateTimeOriginal` 的 `2025-06-19`。README 演示节选中的车程与票价为说明性示例，不是已核实事实，实际使用仍需列入待核实。此轮为本地只读走查，不是绿联 NAS 真机验证，也不等于某个助手自动加载 Skill 的完整实测。
 
 ## 3. 待目标环境验证项（Pending Target Validation）
 
