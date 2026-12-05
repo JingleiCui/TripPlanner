@@ -1,6 +1,6 @@
 # 湖边周末示例 / Lakeside weekend sample
 
-两种复盘都设定于 **2026 年 10 月 18 日**，是为对照测试编写的虚构用户记录。照片是 **2025 年 6 月 19 日** 拍摄的杭州西湖实景，只用于提供真实的场景输入。照片不能证明复盘中的人、体验或出游日期。对照时保持照片与本次出行条件不变，每次仅读取一份复盘。
+两种旅行复盘都设定于 **2026 年 10 月 18 日**，是为对照测试编写的虚构用户记录。照片是 **2025 年 6 月 19 日** 拍摄的杭州西湖实景，只用于提供真实的场景输入。照片不能证明旅行复盘中的人、体验或出游日期。对照时保持照片与本次出行条件不变，每次仅读取一份旅行复盘。
 
 Both fictional reviews are dated **October 18, 2026**. The real West Lake photographs were taken on **June 19, 2025** and illustrate the setting. They do not establish that the fictional trip happened, who attended, or what anyone enjoyed. Keep the photos and trip request fixed when comparing the two reviews.
 

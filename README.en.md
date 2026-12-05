@@ -189,6 +189,7 @@ Installing the general edition alone is enough for offline archive reading and p
 │       └── references/                # Source reading + byte-identical itinerary rules
 ├── evals/
 │   ├── acceptance-cases.md            # A1–A8 core acceptance cases + T1–T4 live tool cases
+│   ├── check_repo.py                  # Zero-dependency read-only repository verification gate
 │   ├── verification.md                # Static check hashes, general-agent test notes, pending hardware checks
 │   └── fixtures/                      # Solo, friends, and family A/B fixtures + licensed West Lake photos
 ├── docs/
@@ -204,9 +205,10 @@ Installing the general edition alone is enough for offline archive reading and p
 
 ## Development & Verification
 
-Both skills consist purely of UTF-8 (no BOM) Markdown files and require no Python virtual environment. With `uliya-skill-kit` installed, run the static checker from the repository root and optionally build a clean submission ZIP free of macOS metadata files:
+Both skills consist purely of UTF-8 (no BOM) Markdown files and require no Python virtual environment. Run the repository verification gate, the `uliya-skill-kit` static checker, and build a clean submission ZIP free of macOS metadata files from the repository root:
 
 ```sh
+python3 evals/check_repo.py
 node "$HOME/.agents/skills/uliya-skill-kit/scripts/check-skill.mjs" skills/trip-planner-ugreen
 (cd skills && COPYFILE_DISABLE=1 zip -r ../trip-planner-ugreen.zip trip-planner-ugreen -x "*/.DS_Store")
 ```
