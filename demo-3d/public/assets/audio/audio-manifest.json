@@ -1,0 +1,408 @@
+{
+  "bpm": 120,
+  "durationSec": 58,
+  "sampleRate": 48000,
+  "tracks": {
+    "full": "/assets/audio/promo-full.mp3",
+    "sfxOnly": "/assets/audio/promo-sfx-only.mp3"
+  },
+  "peakOffsetsSec": {
+    "click-camera.mp3": 0.19,
+    "impact-cine.mp3": 0.55,
+    "pop.mp3": 0.03,
+    "riser-cine.mp3": 1.02,
+    "sparkle.mp3": 1.47,
+    "swoosh-quick.mp3": 0.33,
+    "transition-snap.mp3": 0.11,
+    "transition-soft.mp3": 0.45,
+    "whoosh-big.mp3": 0.71,
+    "whoosh-fast.mp3": 0.72
+  },
+  "cues": [
+    {
+      "targetPeakSec": 0.35,
+      "src": "transition-soft.mp3",
+      "gain": 0.28,
+      "pan": 0.25,
+      "note": "Orb enters studio"
+    },
+    {
+      "targetPeakSec": 0.95,
+      "src": "click-camera.mp3",
+      "gain": 0.68,
+      "pan": -0.18,
+      "note": "Bay 01 pops open"
+    },
+    {
+      "targetPeakSec": 1.22,
+      "src": "pop.mp3",
+      "gain": 0.24,
+      "pan": -0.34,
+      "note": "Polaroid 1"
+    },
+    {
+      "targetPeakSec": 1.32,
+      "src": "pop.mp3",
+      "gain": 0.222,
+      "pan": -0.17,
+      "note": "Polaroid 2"
+    },
+    {
+      "targetPeakSec": 1.42,
+      "src": "pop.mp3",
+      "gain": 0.204,
+      "pan": 0,
+      "note": "Polaroid 3"
+    },
+    {
+      "targetPeakSec": 1.52,
+      "src": "pop.mp3",
+      "gain": 0.186,
+      "pan": 0.17,
+      "note": "Polaroid 4"
+    },
+    {
+      "targetPeakSec": 1.62,
+      "src": "pop.mp3",
+      "gain": 0.16799999999999998,
+      "pan": 0.34,
+      "note": "Polaroid 5"
+    },
+    {
+      "targetPeakSec": 4.72,
+      "src": "whoosh-fast.mp3",
+      "gain": 0.4,
+      "pan": 0.2,
+      "note": "NAS rotates & sheets deal"
+    },
+    {
+      "targetPeakSec": 5.05,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": -0.38,
+      "note": "Sheet 01 crest"
+    },
+    {
+      "targetPeakSec": 5.6,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": -0.19,
+      "note": "Sheet 02 crest"
+    },
+    {
+      "targetPeakSec": 6.15,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": 0,
+      "note": "Sheet 03 crest"
+    },
+    {
+      "targetPeakSec": 6.7,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": 0.19,
+      "note": "Sheet 04 crest"
+    },
+    {
+      "targetPeakSec": 7.25,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": 0.38,
+      "note": "Sheet 05 crest"
+    },
+    {
+      "targetPeakSec": 9.16,
+      "src": "riser-cine.mp3",
+      "gain": 0.38,
+      "pan": 0,
+      "note": "Portal zoom-through riser"
+    },
+    {
+      "targetPeakSec": 9.08,
+      "src": "whoosh-big.mp3",
+      "gain": 0.44,
+      "pan": 0,
+      "note": "Portal rush"
+    },
+    {
+      "targetPeakSec": 9.2,
+      "src": "impact-cine.mp3",
+      "gain": 0.6,
+      "pan": 0,
+      "note": "Portal punch-out Brand Slam"
+    },
+    {
+      "targetPeakSec": 9.95,
+      "src": "transition-soft.mp3",
+      "gain": 0.32,
+      "pan": 0,
+      "note": "Orb sweeps Trip Planner"
+    },
+    {
+      "targetPeakSec": 10.9,
+      "src": "pop.mp3",
+      "gain": 0.22,
+      "pan": -0.36,
+      "note": "Chip 01"
+    },
+    {
+      "targetPeakSec": 11.35,
+      "src": "pop.mp3",
+      "gain": 0.208,
+      "pan": -0.18,
+      "note": "Chip 02"
+    },
+    {
+      "targetPeakSec": 11.8,
+      "src": "pop.mp3",
+      "gain": 0.196,
+      "pan": 0,
+      "note": "Chip 03"
+    },
+    {
+      "targetPeakSec": 12.25,
+      "src": "pop.mp3",
+      "gain": 0.184,
+      "pan": 0.18,
+      "note": "Chip 04"
+    },
+    {
+      "targetPeakSec": 12.7,
+      "src": "pop.mp3",
+      "gain": 0.172,
+      "pan": 0.36,
+      "note": "Chip 05"
+    },
+    {
+      "targetPeakSec": 13.85,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.35,
+      "pan": -0.15,
+      "note": "Station 01 intro"
+    },
+    {
+      "targetPeakSec": 15.1,
+      "src": "transition-soft.mp3",
+      "gain": 0.3,
+      "pan": -0.1,
+      "note": "Router dolly-in"
+    },
+    {
+      "targetPeakSec": 16.35,
+      "src": "transition-snap.mp3",
+      "gain": 0.46,
+      "pan": 0.05,
+      "note": "Route 01 Trigger lock"
+    },
+    {
+      "targetPeakSec": 18,
+      "src": "click-camera.mp3",
+      "gain": 0.5,
+      "pan": 0.05,
+      "note": "Route 02 Confirm lock"
+    },
+    {
+      "targetPeakSec": 19.65,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.32,
+      "pan": 0.1,
+      "note": "Route 03 Bypass pass"
+    },
+    {
+      "targetPeakSec": 19.65,
+      "src": "pop.mp3",
+      "gain": 0.2,
+      "pan": 0.25,
+      "note": "Route 03 check"
+    },
+    {
+      "targetPeakSec": 21.05,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.35,
+      "pan": -0.15,
+      "note": "Station 02 intro"
+    },
+    {
+      "targetPeakSec": 23.25,
+      "src": "click-camera.mp3",
+      "gain": 0.52,
+      "pan": -0.18,
+      "note": "photo-agent 8-pick-2 lift"
+    },
+    {
+      "targetPeakSec": 25.8,
+      "src": "click-camera.mp3",
+      "gain": 0.58,
+      "pan": -0.08,
+      "note": "file-agent confirm click"
+    },
+    {
+      "targetPeakSec": 25.9,
+      "src": "pop.mp3",
+      "gain": 0.24,
+      "pan": 0.28,
+      "note": "file-agent check"
+    },
+    {
+      "targetPeakSec": 27.85,
+      "src": "transition-snap.mp3",
+      "gain": 0.5,
+      "pan": -0.18,
+      "note": "document-agent 6-Bay shield lock"
+    },
+    {
+      "targetPeakSec": 28.05,
+      "src": "sparkle.mp3",
+      "gain": 0.28,
+      "pan": -0.1,
+      "note": "Shield shimmer"
+    },
+    {
+      "targetPeakSec": 30.05,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.35,
+      "pan": -0.15,
+      "note": "Station 03 intro"
+    },
+    {
+      "targetPeakSec": 31.55,
+      "src": "pop.mp3",
+      "gain": 0.22,
+      "pan": -0.28,
+      "note": "Loupe 2011 EXIF"
+    },
+    {
+      "targetPeakSec": 32.45,
+      "src": "pop.mp3",
+      "gain": 0.22,
+      "pan": -0.05,
+      "note": "Loupe 1991 Doc"
+    },
+    {
+      "targetPeakSec": 32.92,
+      "src": "transition-snap.mp3",
+      "gain": 0.56,
+      "pan": -0.15,
+      "note": "Crimson Laser Strike"
+    },
+    {
+      "targetPeakSec": 34.2,
+      "src": "pop.mp3",
+      "gain": 0.22,
+      "pan": 0.28,
+      "note": "Guardrail Check 3"
+    },
+    {
+      "targetPeakSec": 37.05,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.35,
+      "pan": -0.15,
+      "note": "Station 04 intro"
+    },
+    {
+      "targetPeakSec": 40.55,
+      "src": "riser-cine.mp3",
+      "gain": 0.28,
+      "pan": 0,
+      "note": "Light-ruler buildup"
+    },
+    {
+      "targetPeakSec": 40.9,
+      "src": "whoosh-big.mp3",
+      "gain": 0.44,
+      "pan": 0,
+      "note": "Light-ruler sweep"
+    },
+    {
+      "targetPeakSec": 40.7,
+      "src": "transition-snap.mp3",
+      "gain": 0.58,
+      "pan": -0.26,
+      "note": "Left card flip"
+    },
+    {
+      "targetPeakSec": 41.1,
+      "src": "transition-snap.mp3",
+      "gain": 0.58,
+      "pan": 0.26,
+      "note": "Right card flip"
+    },
+    {
+      "targetPeakSec": 44.85,
+      "src": "swoosh-quick.mp3",
+      "gain": 0.35,
+      "pan": -0.15,
+      "note": "Act 08 intro"
+    },
+    {
+      "targetPeakSec": 46.35,
+      "src": "transition-snap.mp3",
+      "gain": 0.32,
+      "pan": -0.25,
+      "note": "Module 1 snap"
+    },
+    {
+      "targetPeakSec": 47.1,
+      "src": "pop.mp3",
+      "gain": 0.305,
+      "pan": -0.13,
+      "note": "Module 2 snap"
+    },
+    {
+      "targetPeakSec": 47.85,
+      "src": "transition-snap.mp3",
+      "gain": 0.29000000000000004,
+      "pan": -0.01,
+      "note": "Module 3 snap"
+    },
+    {
+      "targetPeakSec": 48.65,
+      "src": "pop.mp3",
+      "gain": 0.275,
+      "pan": 0.11,
+      "note": "Module 4 snap"
+    },
+    {
+      "targetPeakSec": 51.35,
+      "src": "impact-cine.mp3",
+      "gain": 0.48,
+      "pan": -0.22,
+      "note": "HALT Shield impact"
+    },
+    {
+      "targetPeakSec": 51.35,
+      "src": "click-camera.mp3",
+      "gain": 0.45,
+      "pan": -0.22,
+      "note": "HALT breaker trip"
+    },
+    {
+      "targetPeakSec": 55.85,
+      "src": "riser-cine.mp3",
+      "gain": 0.32,
+      "pan": 0,
+      "note": "Finale dock riser"
+    },
+    {
+      "targetPeakSec": 55.35,
+      "src": "click-camera.mp3",
+      "gain": 0.62,
+      "pan": -0.15,
+      "note": "Bay 01 clicks flush closed"
+    },
+    {
+      "targetPeakSec": 55.9,
+      "src": "impact-cine.mp3",
+      "gain": 0.52,
+      "pan": 0.1,
+      "note": "STATIC-PASS lock"
+    },
+    {
+      "targetPeakSec": 56.05,
+      "src": "sparkle.mp3",
+      "gain": 0.4,
+      "pan": 0.12,
+      "note": "STATIC-PASS ring bloom"
+    }
+  ]
+}

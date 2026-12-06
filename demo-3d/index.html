@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trip Planner — 绿联 AI NAS Skill 3D 完整宣传片预览台</title>
+  <link rel="stylesheet" href="/src/styles/tokens.css" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <canvas id="webgl-canvas" aria-label="Trip Planner 3D 完整宣传片画布"></canvas>
+    <div class="frame-vignette" aria-hidden="true"></div>
+
+    <!-- Master 120.0 BPM Beat-Synced Audio Tracks (58.0s) -->
+    <audio id="audio-full" src="/assets/audio/promo-full.mp3?v=58s" preload="auto"></audio>
+    <audio id="audio-sfx" src="/assets/audio/promo-sfx-only.mp3?v=58s" preload="auto"></audio>
+
+    <header class="top-telemetry" id="top-telemetry">
+      <div class="brand-tag">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span class="mono">TRIP PLANNER · UGREEN AI NAS · 120 BPM</span>
+      </div>
+      <div class="shot-breadcrumb" id="shot-breadcrumb">
+        <span class="mono shot-index" id="hud-shot-index">01 / 09</span>
+        <span class="shot-divider"></span>
+        <span class="shot-topic" id="hud-shot-topic">开场 · 绿联六盘位 AI NAS 苏醒与记忆弹出</span>
+      </div>
+    </header>
+
+    <button type="button" class="sound-unlock-banner" id="sound-unlock-banner" hidden>
+      🔈 点击任意处从头开启 120 BPM 卡点配乐
+    </button>
+
+    <main class="hud-stage" id="hud-stage" aria-live="polite"></main>
+
+    <div class="global-progress-track" aria-hidden="true">
+      <div class="global-progress-fill" id="global-progress-fill"></div>
+    </div>
+
+    <aside class="director-bar" id="director-bar" aria-label="完整分镜与卡点音轨控制台">
+      <div class="director-row-top">
+        <button type="button" class="ctrl-btn primary" id="btn-play" title="播放 / 暂停 (Space)">
+          <span id="play-icon">❚❚</span>
+          <span id="play-label">暂停</span>
+        </button>
+        <div class="time-readout mono">
+          <span id="time-current">00:00.0</span>
+          <span class="muted">/ 00:58.0</span>
+        </div>
+        <div class="scrubber-wrap">
+          <input
+            type="range"
+            id="timeline-scrubber"
+            min="0"
+            max="58"
+            step="0.05"
+            value="0"
+            aria-label="全片时间轴"
+          />
+        </div>
+        <div class="director-actions">
+          <button type="button" class="ctrl-btn primary" id="btn-audio-mode" title="切换音轨模式 (快捷键 M)">
+            🔊 配乐+音效
+          </button>
+          <button type="button" class="ctrl-btn" id="btn-speed" title="切换倍速">1.0×</button>
+          <button type="button" class="ctrl-btn" id="btn-clean" title="纯净成片视图 (快捷键 H)">纯净视图 (H)</button>
+        </div>
+      </div>
+      <nav class="shot-pills" id="shot-pills" aria-label="9 幕快捷跳转"></nav>
+    </aside>
+
+    <button type="button" class="clean-restore-btn mono" id="btn-restore-ui" title="恢复控制台 (H)">
+      按 H 恢复控制台
+    </button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

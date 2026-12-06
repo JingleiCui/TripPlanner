@@ -1,0 +1,12 @@
+--- evals/fixtures/family/photos/west-lake-01.jpg
+  pixelWidth: 2400
+  pixelHeight: 1600
+  creation: 2025:06:30 10:04:47
+  make: SONY
+  model: ILCE-6300
+--- evals/fixtures/family/photos/west-lake-03.jpg
+  pixelWidth: 2400
+  pixelHeight: 1350
+  creation: 2025:06:30 10:14:33
+  make: SONY
+  model: ILCE-6300

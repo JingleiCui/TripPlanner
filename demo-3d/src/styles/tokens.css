@@ -1,0 +1,51 @@
+:root {
+  /* 1 · PRIMITIVES */
+  --obsidian-950: #05080d;
+  --obsidian-900: #090e16;
+  --obsidian-850: #0e1622;
+  --slate-200: #d9e3ee;
+  --slate-400: #8a9bb0;
+  --slate-600: #46576c;
+  --white: #f5f9ff;
+
+  --teal-400: #00e5a8;
+  --teal-500: #00c48f;
+  --amber-400: #f5a623;
+  --amber-500: #e08e0b;
+  --crimson-400: #ff4d5a;
+
+  /* 2 · SEMANTIC TOKENS */
+  --bg: var(--obsidian-950);
+  --surface: rgba(11, 18, 28, 0.78);
+  --surface-strong: rgba(12, 20, 32, 0.9);
+  --surface-soft: rgba(18, 28, 42, 0.56);
+  --border: rgba(180, 210, 235, 0.14);
+  --border-teal: rgba(0, 229, 168, 0.42);
+  --border-amber: rgba(245, 166, 35, 0.45);
+  --border-crimson: rgba(255, 77, 90, 0.5);
+
+  --text: var(--white);
+  --text-secondary: var(--slate-200);
+  --text-muted: var(--slate-400);
+
+  --accent: var(--teal-400);
+  --accent-warm: var(--amber-400);
+  --accent-danger: var(--crimson-400);
+
+  /* 3 · TYPE & SPACE SCALE */
+  --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", "SF Mono", "Menlo", monospace;
+
+  --text-display: clamp(1.65rem, 1.0rem + 1.75vw, 2.75rem);
+  --text-title: clamp(1.2rem, 0.9rem + 0.9vw, 1.7rem);
+  --text-body: clamp(0.88rem, 0.82rem + 0.22vw, 1.0rem);
+  --text-small: 0.8125rem;
+  --text-micro: 0.72rem;
+
+  --radius-card: 14px;
+  --radius-pill: 999px;
+
+  /* 4 · MOTION TOKENS */
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out-circ: cubic-bezier(0, 0.55, 0.45, 1);
+}

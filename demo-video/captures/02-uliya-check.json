@@ -1,0 +1,30 @@
+{
+  "checkFormatVersion": "2.0.0",
+  "status": "static-pass",
+  "target": {
+    "skillName": "trip-planner-ugreen"
+  },
+  "catalog": {
+    "checkedVersion": "2.2.0"
+  },
+  "files": [
+    {
+      "path": "references/itinerary-rules.md",
+      "sha256": "8f70483787a53ffc718bd1736ef550b1316fabe0ae79ad9dd7f662ae0931bf85"
+    },
+    {
+      "path": "references/source-reading.md",
+      "sha256": "08e553ed1ba801a6598a72422581ec70193c8f10294e6a42f93772308aa5d74f"
+    },
+    {
+      "path": "SKILL.md",
+      "sha256": "77f979f1f87eedda0a73693ef2ce111c1d41229b60e908950ec5580467e0ed9e"
+    }
+  ],
+  "summary": {
+    "errors": 0,
+    "warnings": 0,
+    "info": 0
+  },
+  "diagnostics": []
+}

@@ -1,0 +1,10 @@
+skills/trip-planner-ugreen/SKILL.md
+skills/trip-planner-ugreen/references/itinerary-rules.md
+skills/trip-planner-ugreen/references/source-reading.md
+---
+    101 skills/trip-planner-ugreen/SKILL.md
+     27 skills/trip-planner-ugreen/references/itinerary-rules.md
+     29 skills/trip-planner-ugreen/references/source-reading.md
+    157 total
+---
+ 20K	skills/trip-planner-ugreen

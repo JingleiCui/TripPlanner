@@ -3,10 +3,18 @@
 ![Trip Planner poster: turn travel photos and notes into a destination and a day-by-day itinerary.](docs/assets/trip-planner-poster.png)
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a>
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="docs/assets/trip-planner-promo.mp4">▶ 1080p Promo Video (MP4)</a>
 </p>
 
 **Trip Planner** helps families, friends, and solo travelers who have not picked a destination yet decide where to go next—without starting from generic “top 10” lists. Using read-only access to the travel photos, old itineraries, and trip reviews you explicitly specify, combined with your current departure city, trip length, companion needs (such as a child's midday nap or short walks for an older adult), and budget, it delivers **one top destination, one backup, a slow-paced day-by-day schedule for the top pick, verifiable source citations, and a pre-departure checklist**.
+
+### 3D Product Promo Video (58s)
+
+[![Trip Planner 3D promo animated preview: click for 1080p MP4 with audio](docs/assets/trip-planner-preview.webp)](docs/assets/trip-planner-promo.mp4)
+
+<p align="center">
+  <a href="docs/assets/trip-planner-promo.mp4"><strong>▶ Watch / Download 1080p Promo Video with Audio (docs/assets/trip-planner-promo.mp4)</strong></a>
+</p>
 
 Quick links: [Install](#install) · [Triggers & Guardrails](#triggers--core-guardrails) · [Runnable Output Demo](#runnable-output-demo-ab-comparison) · [UGREEN Uliya Guide](docs/ugreen.md) · [Verification Notes](evals/verification.md)
 
@@ -195,7 +203,7 @@ Installing the general edition alone is enough for offline archive reading and p
 │   ├── verification.md                # Static check hashes, general-agent test notes, pending hardware checks
 │   └── fixtures/                      # Solo, friends, and family A/B fixtures + licensed West Lake photos
 ├── docs/
-│   ├── assets/                        # Hero poster (trip-planner-poster.png)
+│   ├── assets/                        # Hero poster, 58s 1080p promo video (.mp4) & inline preview (.webp)
 │   ├── ugreen.md                      # UGREEN Uliya installation, demo script & 75s video storyboard
 │   └── mcp.md                         # Bilingual MCP setup & smoke test guide
 ├── README.md

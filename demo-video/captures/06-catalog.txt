@@ -1,0 +1,5 @@
+catalogVersion: 2.2.0
+domains: 7 音乐 / 影视 / 监控中心 / 文件管理 / 文档 / 知识 / 相册
+clis: 9 actions: 84
+agent mapping: {"media-agent":2,"security-monitor-agent":1,"file-agent":3,"document-agent":1,"knowledge-agent":1,"photo-agent":1}
+used in ugreen skill: ug-photo -> photo-agent | ug-filesystem -> file-agent | ug-document -> document-agent

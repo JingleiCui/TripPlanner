@@ -3,10 +3,18 @@
 ![Trip Planner 海报：从照片和旅行复盘，到下一站和逐日行程。](docs/assets/trip-planner-poster.png)
 
 <p align="center">
-  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a>
+  <a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="docs/assets/trip-planner-promo.mp4">▶ 1080p 有声演示视频（MP4）</a>
 </p>
 
 **Trip Planner** 面向“还没定下一次去哪儿、但不想从零翻大众网红攻略”的家庭、朋友与独行者。它只读取你明确指定的历史旅行照片、旧行程与旅行复盘，结合本次出发地、天数、同行者（如孩子午休、老人少走路）和预算硬约束，交付**一个主推目的地、一个备选目的地、主推方案的逐日慢节奏安排、可回查的证据出处，以及出发前待核实清单**。
+
+### 3D 产品演示视频（58s）
+
+[![Trip Planner 3D 产品宣传片动态预览：点击打开 1080p 有声成片](docs/assets/trip-planner-preview.webp)](docs/assets/trip-planner-promo.mp4)
+
+<p align="center">
+  <a href="docs/assets/trip-planner-promo.mp4"><strong>▶ 点击查看 / 下载 1080p 完整有声卡点成片（docs/assets/trip-planner-promo.mp4）</strong></a>
+</p>
 
 快速导航：[安装](#安装) · [触发条件与核心规则](#触发条件与核心规则) · [可运行效果演示](#可运行效果演示ab-对照) · [绿联 Uliya 指南](docs/ugreen.md) · [验证记录](evals/verification.md)
 
@@ -195,7 +203,7 @@ npx skills add https://github.com/JingleiCui/TripPlanner --skill trip-planner -a
 │   ├── verification.md                # 静态检查哈希、通用助手实测观察与待真机验证项
 │   └── fixtures/                      # 独行、朋友、家庭 A/B 对照测试集与公开许可实景图
 ├── docs/
-│   ├── assets/                        # 主视觉海报（trip-planner-poster.png）
+│   ├── assets/                        # 主视觉海报、58s 1080p 有声成片 (.mp4) 与首页动态预览 (.webp)
 │   ├── ugreen.md                      # 绿联 Uliya 安装、演示脚本与 75 秒视频分镜指南
 │   └── mcp.md                         # 通用版 MCP 连接与自测说明（中英双语）
 ├── README.md

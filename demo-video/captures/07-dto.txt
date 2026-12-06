@@ -1,0 +1,10 @@
+--- evals/fixtures/family/photos/west-lake-01.jpg
+  Make: SONY
+  Model: ILCE-6300
+  DateTime: 2025:06:30 10:04:47
+  sips exif:DateTimeOriginal -> <nil>
+--- evals/fixtures/family/photos/west-lake-03.jpg
+  Make: SONY
+  Model: ILCE-6300
+  DateTime: 2025:06:30 10:14:33
+  sips exif:DateTimeOriginal -> <nil>

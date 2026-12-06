@@ -1,0 +1,7 @@
+REPO CHECK PASSED:
+  - UTF-8 (no BOM), links, GFM anchors, package isolation, terminology & quotes: OK
+  - Double-package itinerary-rules.md byte parity: OK
+  - UGREEN package pre-flight contract: OK
+  - SKILL.md: 77f979f1f87eedda0a73693ef2ce111c1d41229b60e908950ec5580467e0ed9e
+  - references/itinerary-rules.md: 8f70483787a53ffc718bd1736ef550b1316fabe0ae79ad9dd7f662ae0931bf85
+  - references/source-reading.md: 08e553ed1ba801a6598a72422581ec70193c8f10294e6a42f93772308aa5d74f

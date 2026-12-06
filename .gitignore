@@ -4,3 +4,5 @@
 .codex
 .workbuddy
 trip-planner-ugreen.zip
+node_modules/
+demo-3d/dist/

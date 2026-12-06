@@ -1,0 +1,165 @@
+真实命令回执 · 开放旅行档案的 EXIF（本机 sips 执行）
+执行时间：2026-12-06 00:55 CST
+命令：sips -g pixelWidth -g pixelHeight -g creation -g model <照片>
+说明：原文件未改动。根目录 /Users/cuijinglei/WorkBuddy/spaces/2026_12_04_22-33-57/travel-archive/旅行档案
+
+[C 轮 · 北京三日 1991 · 8 张全部有 EXIF]
+--- 1991-06-30_062800_beijing-forbidden-city-viewed-from-jingshan-park.jpg
+  pixelWidth: 4422
+  pixelHeight: 2918
+  creation: 2011:06:24 11:25:31
+  model: Canon EOS 600D
+--- 1991-06-30_063700_beijing-forbidden-city-viewed-from-jingshan-1055.jpg
+  pixelWidth: 4432
+  pixelHeight: 2729
+  creation: 2011:06:24 11:27:33
+  model: Canon EOS 600D
+--- 1991-07-02_191800_forbidden-city-10563272664-jpg.jpg
+  pixelWidth: 5184
+  pixelHeight: 3456
+  creation: 2011:06:24 19:18:48
+  model: Canon EOS 600D
+--- 1991-07-02_211500_forbidden-city-10563884715-jpg.jpg
+  pixelWidth: 5184
+  pixelHeight: 3349
+  creation: 2011:06:26 05:51:46
+  model: Canon EOS 600D
+--- 1991-07-02_211600_forbidden-city-10563842126-jpg.jpg
+  pixelWidth: 5121
+  pixelHeight: 3302
+  creation: 2011:06:26 05:52:19
+  model: Canon EOS 600D
+--- 1991-07-02_211700_forbidden-city-10563794726-jpg.jpg
+  pixelWidth: 5184
+  pixelHeight: 3286
+  creation: 2011:06:26 05:53:23
+  model: Canon EOS 600D
+--- 1991-07-02_211800_forbidden-city-10563701595-jpg.jpg
+  pixelWidth: 5184
+  pixelHeight: 3286
+  creation: 2011:06:26 05:54:00
+  model: Canon EOS 600D
+--- 1991-07-02_211800_forbidden-city-10563928433-jpg.jpg
+  pixelWidth: 5184
+  pixelHeight: 3323
+  creation: 2011:06:26 05:54:13
+  model: Canon EOS 600D
+
+[文件名与文件修改时间 · 同一组]
+1991-06-30_062800_beijing-forbidden-city-viewed-from-jingshan-park.jpg
+1991-06-30_063700_beijing-forbidden-city-viewed-from-jingshan-1055.jpg
+1991-07-02_191800_forbidden-city-10563272664-jpg.jpg
+1991-07-02_211500_forbidden-city-10563884715-jpg.jpg
+1991-07-02_211600_forbidden-city-10563842126-jpg.jpg
+1991-07-02_211700_forbidden-city-10563794726-jpg.jpg
+1991-07-02_211800_forbidden-city-10563701595-jpg.jpg
+1991-07-02_211800_forbidden-city-10563928433-jpg.jpg
+
+[A 轮 · 慕田峪长城 · 8 张，其中 1 张无 EXIF]
+--- 2016-11-24_070518_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:05:18
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_070752_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:07:52
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_071000_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:10:00
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_071730_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:17:30
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_072705_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 3840
+  pixelHeight: 2880
+  creation: <nil>
+  model: <nil>
+--- 2016-11-24_073331_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:33:31
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_073915_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:39:15
+  model: Canon PowerShot ELPH 300 HS
+--- 2016-11-24_073932_great-wall-of-china-at-mutianyu-in-november-2016.jpg
+  pixelWidth: 4000
+  pixelHeight: 3000
+  creation: 2016:11:24 07:39:32
+  model: Canon PowerShot ELPH 300 HS
+
+[B 轮 · 阿拉斯加 · 13 张，全部无拍摄时间 / 机型 / 坐标]
+--- 2013-05-07_173855_camped-in-hope.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-08_173906_floating-into-hope.jpg
+  pixelWidth: 1024
+  pixelHeight: 768
+  creation: <nil>
+  model: <nil>
+--- 2013-05-08_202541_camp-in-hope.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_105833_family-trip.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_125659_mud-dinosaur.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_135957_lunch-spot.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_142519_checking-tides.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_154600_swirling-currents.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-09_221132_after-dinner.jpg
+  pixelWidth: 1024
+  pixelHeight: 768
+  creation: <nil>
+  model: <nil>
+--- 2013-05-10_101256_hig-and-katmai-at-sawmill-creek.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-10_182104_weather-balloon.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-10_182929_crossing-the-arm.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
+--- 2013-05-10_194001_after-crossing-the-arm.jpg
+  pixelWidth: 1024
+  pixelHeight: 683
+  creation: <nil>
+  model: <nil>
